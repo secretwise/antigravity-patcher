@@ -1,12 +1,14 @@
 # Antigravity Patcher
 
-Открытая Rust-версия патчера Antigravity IDE, Antigravity Manager, Antigravity CLI и расширения Google Antigravity для VS Code. Программа меняет локальные файлы установки и сохраняет резервную копию рядом с каждым изменённым файлом.
+rust port для ag cli & ag v2
 
-Это переработка проекта [AvenCores-open-antigravity-patcher](https://github.com/trustybird/AvenCores-open-antigravity-patcher). Лицензия GPL-3.0 сохранена.
+рекод проекта [AvenCores-open-antigravity-patcher](https://github.com/trustybird/AvenCores-open-antigravity-patcher). спасибо
 
-Автор Rust-порта: **@cashgrabbing**.
+мой телеграмм: **@cashgrabbing**.
 
-## Сборка
+ниже ии кака
+
+## сборка
 
 Установите стабильный Rust toolchain и выполните:
 
@@ -14,7 +16,7 @@
 
 Готовый исполняемый файл находится в каталоге target/release.
 
-## Запуск
+## запуск
 
 Запустите программу без параметров, чтобы открыть меню и проверить стандартные расположения установок:
 
